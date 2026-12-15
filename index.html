@@ -121,7 +121,7 @@
     <!-- ==================== 한국어 버전 ==================== -->
     <div id="section-ko" class="section-ko">
       <h1>개인정보처리방침</h1>
-      <p class="subtitle">한자마스터(HanjaMaster) | 시행일: 2026년 3월 25일 | 최종 수정일: 2026년 12월 14일 | 버전 1.4</p>
+      <p class="subtitle">한자마스터(HanjaMaster) | 시행일: 2026년 3월 25일 | 최종 수정일: 2026년 12월 15일 | 버전 1.5</p>
 
       <div class="highlight">
         <strong>개정 안내(2026년 9월 20일 공지):</strong> 광고 수익 개선을 위해 <strong>Meta Audience Network</strong>를 AdMob 미디에이션 광고 파트너로 추가했습니다. 이에 따라 제1조·제2조·제3조·제5조가 개정되었으며, 개정 내용은 제8조에 따라 공지 후 7일이 경과한 <strong>2026년 9월 27일부터</strong> 효력이 발생합니다.
@@ -182,7 +182,7 @@
             <td>Firebase</td>
           </tr>
           <tr>
-            <td>익명 학습량 통계(날짜, 목표 급수, 그날 배운 한자 수·복습 수·퀴즈 문항 수·쓰기 수·학습 시간)</td>
+            <td>익명 학습량 통계(날짜, 목표 급수와 학습 급수, 학습 계획이 있는지와 계획한 하루 양(새 한자·퀴즈 문항·쓰기), 그날 계획한 양을 채웠는지와 「오늘 완료」를 눌렀는지, 그날 배운 한자 수·복습 수·퀴즈 문항 수와 맞힌 수·쓰기 수·학습 시간, 목표 범위의 한자 수와 그중 완전히 외운 한자 수, 서버에 기록된 시각)</td>
             <td>같은 목표를 가진 다른 학습자의 평균과 견주어 학습 현황을 보여 주기 위한 통계 산출</td>
             <td>Google Firebase Firestore</td>
           </tr>
@@ -190,7 +190,7 @@
       </table>
 
       <p>
-        <strong>익명 학습량 통계에 대하여:</strong> 이 통계는 기기마다 자동으로 만들어지는 <strong>익명 식별자</strong>에만 연결되며, 이름·이메일·전화번호·기기 정보는 함께 보내지 않습니다. 보내는 것은 날짜별 학습량 숫자뿐이고, 학습한 한자가 무엇인지, 무엇을 틀렸는지는 보내지 않습니다. 앱은 이 자료를 다시 읽지 않으며, 전체 평균과 분포만 따로 계산해 내려받습니다.
+        <strong>익명 학습량 통계에 대하여:</strong> 이 통계는 기기마다 자동으로 만들어지는 <strong>통계 전용 익명 식별자</strong>에만 연결되며, 구글·애플 로그인 계정과는 연결하지 않습니다. 이름·이메일·전화번호·기기 정보도 함께 보내지 않습니다. 보내는 것은 날짜별 학습량 숫자뿐이고, 학습한 한자가 무엇인지, 무엇을 틀렸는지는 보내지 않습니다. 앱은 이 자료를 다시 읽지 않으며, 전체 평균과 분포만 따로 계산해 내려받습니다.
       </p>
       <p>
         <strong>이 수집은 설정에서 끌 수 있습니다.</strong> 설정 화면의 <strong>"학습량 통계 보내기"</strong>를 끄면 그 즉시 전송이 멈춥니다(제5조 참고). 끄더라도 앱의 모든 기능은 그대로 쓸 수 있습니다.
@@ -369,7 +369,7 @@
     <!-- ==================== English Version ==================== -->
     <div id="section-en" class="section-en">
       <h1>Privacy Policy</h1>
-      <p class="subtitle">HanjaMaster | Effective Date: March 25, 2026 | Last Updated: December 14, 2026 | Version 1.4</p>
+      <p class="subtitle">HanjaMaster | Effective Date: March 25, 2026 | Last Updated: December 15, 2026 | Version 1.5</p>
 
       <div class="highlight">
         <strong>Notice of change (announced September 20, 2026):</strong> To improve ad revenue, we have added <strong>Meta Audience Network</strong> as an ad partner through AdMob mediation. Sections 1, 2, 3, and 5 have been updated accordingly. Under Section 8, these changes take effect 7 days after this notice, on <strong>September 27, 2026</strong>.
@@ -429,7 +429,7 @@
             <td>Firebase</td>
           </tr>
           <tr>
-            <td>Anonymous study statistics (date, target level, characters learned, reviews, quiz questions, writing practice and study time for that day)</td>
+            <td>Anonymous study statistics (date; target level and study level; whether you have a study plan and its daily amounts for new characters, quiz questions and writing; whether you met that plan and whether you tapped “Done for today”; characters learned, reviews, quiz questions and correct answers, writing practice and study time for that day; the number of characters in your target range and how many of them you have fully memorized; the time the record reached the server)</td>
             <td>Computing averages so we can show you how your pace compares with other learners aiming at the same level</td>
             <td>Google Firebase Firestore</td>
           </tr>
@@ -437,7 +437,7 @@
       </table>
 
       <p>
-        <strong>About the anonymous study statistics:</strong> These figures are tied only to an <strong>anonymous identifier</strong> generated on your device. No name, email address, phone number or device information is sent with them. Only daily totals are sent — not which characters you studied, and not what you got wrong. The app never reads this data back; it only downloads the overall averages and distribution.
+        <strong>About the anonymous study statistics:</strong> These figures are tied only to an <strong>anonymous identifier used for statistics alone</strong>, generated on your device. It is never linked to the Google or Apple account you sign in with, and no name, email address, phone number or device information is sent with them. Only daily totals are sent — not which characters you studied, and not what you got wrong. The app never reads this data back; it only downloads the overall averages and distribution.
       </p>
       <p>
         <strong>You can turn this off.</strong> Switch off <strong>"Send study statistics"</strong> in the app's Settings and transmission stops immediately (see Section 5). Every feature of the app keeps working either way.
