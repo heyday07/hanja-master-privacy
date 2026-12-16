@@ -121,7 +121,7 @@
     <!-- ==================== 한국어 버전 ==================== -->
     <div id="section-ko" class="section-ko">
       <h1>개인정보처리방침</h1>
-      <p class="subtitle">한자마스터(HanjaMaster) | 시행일: 2026년 3월 25일 | 최종 수정일: 2026년 12월 15일 | 버전 1.5</p>
+      <p class="subtitle">한자마스터(HanjaMaster) | 시행일: 2026년 3월 25일 | 최종 수정일: 2026년 12월 16일 | 버전 1.6</p>
 
       <div class="highlight">
         <strong>개정 안내(2026년 9월 20일 공지):</strong> 광고 수익 개선을 위해 <strong>Meta Audience Network</strong>를 AdMob 미디에이션 광고 파트너로 추가했습니다. 이에 따라 제1조·제2조·제3조·제5조가 개정되었으며, 개정 내용은 제8조에 따라 공지 후 7일이 경과한 <strong>2026년 9월 27일부터</strong> 효력이 발생합니다.
@@ -132,7 +132,7 @@
       <h2>제1조 (수집하는 개인정보 항목 및 수집 방법)</h2>
 
       <div class="highlight">
-        <strong>핵심 요약:</strong> 한자마스터는 회원가입을 요구하지 않으며, 아래 "선택적 계정 동기화" 기능을 켜지 않는 한 이용자의 이름, 이메일, 전화번호 등 개인식별정보를 수집하지 않습니다.
+        <strong>핵심 요약:</strong> 한자마스터는 회원가입을 요구하지 않으며, 아래 "선택적 계정 동기화" 기능을 켜거나 "건의·문의하기"에 답장 받을 이메일을 직접 적지 않는 한 이용자의 이름, 이메일, 전화번호 등 개인식별정보를 수집하지 않습니다.
       </div>
 
       <h3>1. 자동 수집 항목</h3>
@@ -191,6 +191,7 @@
 
       <p>
         <strong>익명 학습량 통계에 대하여:</strong> 이 통계는 기기마다 자동으로 만들어지는 <strong>통계 전용 익명 식별자</strong>에만 연결되며, 구글·애플 로그인 계정과는 연결하지 않습니다. 이름·이메일·전화번호·기기 정보도 함께 보내지 않습니다. 보내는 것은 날짜별 학습량 숫자뿐이고, 학습한 한자가 무엇인지, 무엇을 틀렸는지는 보내지 않습니다. 앱은 이 자료를 다시 읽지 않으며, 전체 평균과 분포만 따로 계산해 내려받습니다.
+        같은 기기에서 보낸 기록은 이 식별자로 묶여 저장됩니다. 이 식별자만으로는 이름·이메일 등 누구인지 알 수 없는 <strong>가명 정보</strong>이며, 원자료는 <strong>수집일로부터 1년이 지나면 삭제</strong>합니다.
       </p>
       <p>
         <strong>이 수집은 설정에서 끌 수 있습니다.</strong> 설정 화면의 <strong>"학습량 통계 보내기"</strong>를 끄면 그 즉시 전송이 멈춥니다(제5조 참고). 끄더라도 앱의 모든 기능은 그대로 쓸 수 있습니다.
@@ -231,8 +232,32 @@
       </table>
       <p>로그아웃해도 기기와 Firebase에 이미 저장된 데이터는 삭제되지 않습니다. 계정 및 관련 데이터 삭제는 제5조를 참고하세요.</p>
 
-      <h3>3. 수집하지 않는 정보</h3>
-      <p>위 선택적 계정 동기화 기능을 켜지 않는 한, 본 앱은 다음 정보를 수집하지 않습니다.</p>
+      <h3>3. 건의·문의하기</h3>
+      <p>설정 화면의 <strong>"건의·문의하기"</strong>로 의견을 보내면 아래 정보가 전송됩니다. 로그인 여부와 관계없이, 이용자가 직접 보낼 때에만 전송됩니다.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>수집 항목</th>
+            <th>수집 목적</th>
+            <th>수집 주체</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>문의 내용, 답장 받을 이메일 주소(선택 — 적은 경우에만)</td>
+            <td>문의 확인 및 답변</td>
+            <td>Google Forms(Google 스프레드시트에 저장)</td>
+          </tr>
+          <tr>
+            <td>앱 버전, 기기 제조사·모델, OS 버전</td>
+            <td>문제 재현 및 원인 확인</td>
+            <td>Google Forms(Google 스프레드시트에 저장)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>4. 수집하지 않는 정보</h3>
+      <p>위 선택적 계정 동기화 기능을 켜거나 건의·문의하기에 이메일을 직접 적지 않는 한, 본 앱은 다음 정보를 수집하지 않습니다.</p>
       <ul>
         <li>이름, 이메일, 전화번호 등 개인식별정보</li>
         <li>위치 정보(GPS)</li>
@@ -247,6 +272,8 @@
         <li><strong>앱 품질 개선:</strong> 사용 패턴 분석을 통한 기능 개선 및 사용자 경험 최적화</li>
         <li><strong>앱 안정성 확보:</strong> 앱 충돌 원인 분석 및 버그 수정</li>
         <li><strong>계정 동기화(선택):</strong> 로그인한 이용자의 학습 진도·설정을 다른 기기와 동기화</li>
+        <li><strong>익명 학습량 통계(끌 수 있음):</strong> 같은 목표를 가진 학습자들의 평균·분포 산출</li>
+        <li><strong>문의 응대:</strong> 건의·문의하기로 받은 내용의 확인과 답변</li>
       </ol>
 
       <h2>제3조 (개인정보의 제3자 제공)</h2>
@@ -294,7 +321,7 @@
           <tr>
             <td>Firebase Authentication</td>
             <td>Google LLC</td>
-            <td>선택적 로그인(계정 동기화)</td>
+            <td>선택적 로그인(계정 동기화), 익명 학습량 통계용 익명 식별자 발급</td>
             <td><a href="https://firebase.google.com/support/privacy" target="_blank">링크</a></td>
           </tr>
           <tr>
@@ -306,19 +333,27 @@
           <tr>
             <td>Firebase Firestore</td>
             <td>Google LLC</td>
-            <td>선택적 학습 진도·설정 동기화</td>
+            <td>선택적 학습 진도·설정 동기화, 익명 학습량 통계 저장</td>
             <td><a href="https://firebase.google.com/support/privacy" target="_blank">링크</a></td>
+          </tr>
+          <tr>
+            <td>Google Forms / Google 스프레드시트</td>
+            <td>Google LLC</td>
+            <td>건의·문의 접수</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank">링크</a></td>
           </tr>
         </tbody>
       </table>
 
       <h2>제4조 (개인정보의 보유 및 파기)</h2>
-      <p>회사는 이용자의 개인정보를 직접 저장하는 서버를 운영하지 않습니다. 자동 수집되는 정보는 각 제3자 서비스 제공자(Google)의 정책에 따라 보유·파기됩니다.</p>
+      <p>회사는 별도 서버를 운영하지 않고 Google의 클라우드 서비스(Firebase 등)를 이용합니다. 자동 수집되는 정보는 아래 기간 또는 각 제3자 서비스 제공자(Google)의 정책에 따라 보유·파기됩니다.</p>
       <ul>
         <li><strong>Firebase Analytics 데이터:</strong> Google 정책에 따라 최대 14개월 보유 후 자동 삭제</li>
         <li><strong>Crashlytics 데이터:</strong> 90일간 보유 후 자동 삭제</li>
         <li><strong>광고 식별자:</strong> 이용자가 기기 설정에서 직접 초기화 가능</li>
         <li><strong>계정 동기화 데이터(이메일, 학습 진도, 설정):</strong> 로그인을 켠 이용자에 한해 보유되며, 로그아웃만으로는 삭제되지 않습니다. 제5조의 방법으로 삭제를 요청하시면 지체 없이 삭제합니다.</li>
+        <li><strong>익명 학습량 통계:</strong> 수집일로부터 1년이 지나면 삭제합니다.</li>
+        <li><strong>건의·문의 내용과 이메일:</strong> 문의 처리를 마친 날로부터 1년이 지나면 삭제합니다.</li>
       </ul>
 
       <h2>제5조 (이용자의 권리와 행사 방법)</h2>
@@ -328,7 +363,7 @@
         <li><strong>맞춤형 광고 거부(iOS):</strong> iPhone 설정 &gt; 개인정보 보호 및 보안 &gt; 추적 에서 "앱이 추적을 요청하도록 허용"을 끄거나 한자마스터 항목을 끕니다. 또는 iPhone 설정 &gt; 개인정보 보호 및 보안 &gt; Apple 광고 에서 "개인 맞춤형 광고"를 끕니다</li>
         <li><strong>광고 식별자 초기화:</strong> Android 기기 설정 &gt; Google &gt; 광고 &gt; "광고 ID 재설정"</li>
         <li><strong>분석 데이터 수집 거부:</strong> 앱 삭제를 통해 이후 데이터 수집을 중단할 수 있습니다</li>
-        <li><strong>익명 학습량 통계 수집 거부:</strong> 설정 화면의 "학습량 통계 보내기"를 끄면 즉시 중단됩니다. 다만 그전에 보낸 날짜별 숫자는 어느 이용자의 것인지 가려낼 수 없는 익명 기록이라 개별 삭제가 불가능하며, 전체 평균을 내는 데에만 쓰입니다</li>
+        <li><strong>익명 학습량 통계 수집 거부:</strong> 설정 화면의 "학습량 통계 보내기"를 끄면 즉시 중단됩니다. 그전에 보낸 기록은 누구인지 알 수 없는 통계 전용 식별자로만 묶여 있고 이 식별자는 이용자에게 표시되지 않아, 이용자별로 골라 삭제해 드리기는 어렵습니다. 대신 수집일로부터 1년이 지나면 삭제되며, 그동안 전체 평균을 내는 데에만 쓰입니다</li>
         <li><strong>계정 동기화 로그인 해제:</strong> 설정 화면의 로그아웃 버튼으로 언제든 끌 수 있습니다(기기에 저장된 학습 기록은 유지됩니다)</li>
         <li><strong>앱 내 계정 삭제:</strong> 설정 화면의 "계정 삭제"를 누르면 클라우드 계정과 동기화된 데이터가 삭제되고, 구글 또는 Apple 로그인 연결도 해제됩니다</li>
         <li><strong>계정 및 동기화 데이터 삭제 요청(이메일):</strong> <a href="https://heyday07.github.io/hanjamaster-delete-account.html" target="_blank">계정 삭제 안내 페이지</a>의 절차를 따르거나 아래 연락처로 요청하시면 지체 없이 처리합니다</li>
@@ -369,7 +404,7 @@
     <!-- ==================== English Version ==================== -->
     <div id="section-en" class="section-en">
       <h1>Privacy Policy</h1>
-      <p class="subtitle">HanjaMaster | Effective Date: March 25, 2026 | Last Updated: December 15, 2026 | Version 1.5</p>
+      <p class="subtitle">HanjaMaster | Effective Date: March 25, 2026 | Last Updated: December 16, 2026 | Version 1.6</p>
 
       <div class="highlight">
         <strong>Notice of change (announced September 20, 2026):</strong> To improve ad revenue, we have added <strong>Meta Audience Network</strong> as an ad partner through AdMob mediation. Sections 1, 2, 3, and 5 have been updated accordingly. Under Section 8, these changes take effect 7 days after this notice, on <strong>September 27, 2026</strong>.
@@ -380,7 +415,7 @@
       <h2>1. Information We Collect</h2>
 
       <div class="highlight">
-        <strong>Key Summary:</strong> HanjaMaster does not require account registration. Unless you turn on the optional account sync feature described below, we do not collect any personally identifiable information such as name, email, or phone number.
+        <strong>Key Summary:</strong> HanjaMaster does not require account registration. Unless you turn on the optional account sync feature described below, or type your email address into "Feedback & Contact" so we can reply, we do not collect any personally identifiable information such as name, email, or phone number.
       </div>
 
       <h3>Automatically Collected Information</h3>
@@ -438,6 +473,7 @@
 
       <p>
         <strong>About the anonymous study statistics:</strong> These figures are tied only to an <strong>anonymous identifier used for statistics alone</strong>, generated on your device. It is never linked to the Google or Apple account you sign in with, and no name, email address, phone number or device information is sent with them. Only daily totals are sent — not which characters you studied, and not what you got wrong. The app never reads this data back; it only downloads the overall averages and distribution.
+        Records sent from the same device are grouped under that identifier. The identifier alone does not reveal who you are (no name or email) — it is <strong>pseudonymous data</strong> — and the raw records are <strong>deleted one year after they are collected</strong>.
       </p>
       <p>
         <strong>You can turn this off.</strong> Switch off <strong>"Send study statistics"</strong> in the app's Settings and transmission stops immediately (see Section 5). Every feature of the app keeps working either way.
@@ -478,8 +514,32 @@
       </table>
       <p>Signing out does not delete data already stored on your device or in Firebase. See Section 5 for how to request deletion.</p>
 
+      <h3>Feedback &amp; Contact</h3>
+      <p>When you send a message with <strong>"Feedback &amp; Contact"</strong> in Settings, the following is sent. This happens only when you send it yourself, whether or not you are signed in.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Purpose</th>
+            <th>Collected By</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Your message; an email address for our reply (optional — only if you enter one)</td>
+            <td>Reading and answering your message</td>
+            <td>Google Forms (stored in Google Sheets)</td>
+          </tr>
+          <tr>
+            <td>App version, device manufacturer and model, OS version</td>
+            <td>Reproducing and diagnosing the problem</td>
+            <td>Google Forms (stored in Google Sheets)</td>
+          </tr>
+        </tbody>
+      </table>
+
       <h3>Information We Do NOT Collect</h3>
-      <p>Unless you turn on the optional account sync feature above, we do not collect:</p>
+      <p>Unless you turn on the optional account sync feature above, or enter your email address in "Feedback &amp; Contact", we do not collect:</p>
       <ul>
         <li>Name, email, phone number, or other personal identifiers</li>
         <li>Location data (GPS)</li>
@@ -493,6 +553,8 @@
         <li><strong>App Improvement:</strong> Analyzing usage patterns to improve features and user experience</li>
         <li><strong>App Stability:</strong> Identifying and fixing crashes and bugs</li>
         <li><strong>Account sync (optional):</strong> Syncing a signed-in user's study progress and settings across devices</li>
+        <li><strong>Anonymous study statistics (can be turned off):</strong> Computing averages and distributions for learners with the same goal</li>
+        <li><strong>Support:</strong> Reading and answering messages sent through "Feedback &amp; Contact"</li>
       </ol>
 
       <h2>3. Third-Party Services</h2>
@@ -534,7 +596,7 @@
           <tr>
             <td>Firebase Authentication</td>
             <td>Google LLC</td>
-            <td>Optional sign-in (account sync)</td>
+            <td>Optional sign-in (account sync); issuing the anonymous identifier for study statistics</td>
             <td><a href="https://firebase.google.com/support/privacy" target="_blank">Link</a></td>
           </tr>
           <tr>
@@ -546,19 +608,27 @@
           <tr>
             <td>Firebase Firestore</td>
             <td>Google LLC</td>
-            <td>Optional progress/settings sync</td>
+            <td>Optional progress/settings sync; storing anonymous study statistics</td>
             <td><a href="https://firebase.google.com/support/privacy" target="_blank">Link</a></td>
+          </tr>
+          <tr>
+            <td>Google Forms / Google Sheets</td>
+            <td>Google LLC</td>
+            <td>Receiving feedback and inquiries</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank">Link</a></td>
           </tr>
         </tbody>
       </table>
 
       <h2>4. Data Retention and Deletion</h2>
-      <p>We do not operate servers that directly store user data. Automatically collected data is retained and deleted according to each third-party service provider's policies:</p>
+      <p>We do not run our own servers; we use Google's cloud services (such as Firebase). Data is retained and deleted for the periods below or according to each third-party service provider's policies:</p>
       <ul>
         <li><strong>Firebase Analytics:</strong> Retained for up to 14 months, then automatically deleted</li>
         <li><strong>Crashlytics:</strong> Retained for 90 days, then automatically deleted</li>
         <li><strong>Advertising ID:</strong> Can be reset by users in device settings</li>
         <li><strong>Account sync data (email, study progress, settings):</strong> Retained only for users who sign in; signing out alone does not delete it. See Section 5 to request deletion.</li>
+        <li><strong>Anonymous study statistics:</strong> Deleted one year after collection</li>
+        <li><strong>Feedback messages and email addresses:</strong> Deleted one year after we finish handling the inquiry</li>
       </ul>
 
       <h2>5. Your Rights</h2>
@@ -567,7 +637,7 @@
         <li><strong>Opt out of personalized ads (iOS):</strong> iPhone Settings &gt; Privacy &amp; Security &gt; Tracking, turn off "Allow Apps to Request to Track" or turn off HanjaMaster. Or iPhone Settings &gt; Privacy &amp; Security &gt; Apple Advertising, turn off "Personalized Ads"</li>
         <li><strong>Reset Advertising ID:</strong> Android: Device Settings &gt; Google &gt; Ads &gt; "Reset advertising ID"</li>
         <li><strong>Stop data collection:</strong> Uninstalling the app will stop all future data collection</li>
-        <li><strong>Opt out of anonymous study statistics:</strong> Switch off "Send study statistics" on the Settings screen and transmission stops immediately. Figures already sent cannot be deleted individually, because they carry nothing that identifies who sent them; they are used only to compute averages</li>
+        <li><strong>Opt out of anonymous study statistics:</strong> Switch off "Send study statistics" on the Settings screen and transmission stops immediately. Records already sent are grouped only under a statistics identifier that does not reveal who you are and is not shown to you, so we cannot pick out and delete one person's records. Instead they are deleted one year after collection, and until then are used only to compute averages</li>
         <li><strong>Turn off account sync:</strong> Sign out anytime from the Settings screen (data already on your device is kept)</li>
         <li><strong>Delete your account in the app:</strong> Use the "Delete account" option on the Settings screen. This deletes your cloud account and synced data, and unlinks your Google or Apple sign-in from HanjaMaster</li>
         <li><strong>Request account or data deletion by email:</strong> Follow the steps on our <a href="https://heyday07.github.io/hanjamaster-delete-account.html" target="_blank">account deletion page</a>, or contact us at the email below</li>
